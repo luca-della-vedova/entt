@@ -17,7 +17,7 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
-    - run: bazelisk test --config=ci ...
+    - run: bazelisk test --config=ci --repo_env=CC=clang --repo_env=CXX=clang++ ...
       working-directory: test
       env:
         USE_BAZEL_VERSION: 6.x
